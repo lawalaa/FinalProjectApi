@@ -1,7 +1,5 @@
 namespace FinalProjectApi;
 
-public enum ProgramYear { freshman = 1, Sophomore, Junior, Senior, Graduate }
-
 public class TeamMember
 {
     public int Id { get; set; }
